@@ -24,7 +24,7 @@
  <div class="sub" data-t="menuSub">Roll the crystal ball through procedurally generated wooden mazes &mdash; pits, water, ice, conveyors, fans, crumbling planks and moving barriers. Every level comes from your seed.</div>
  <div class="row"><input id="seed" type="text" spellcheck="false" autocomplete="off" placeholder="SEED" maxlength="16" data-ph="seedPh">
  <button class="btn sq" id="dice" title="Random seed" data-tip="diceTip">&#127922;</button></div>
- <div class="row"><span class="sub" data-t="lvStart">start at level<input id="lv" type="text" inputmode="numeric" pattern="[0-9]*" style="width:60px" value="1"></div>
+ <div class="row"><span class="sub" data-t="lvStart">start at level</span><input id="lv" type="text" inputmode="numeric" pattern="[0-9]*" style="width:60px" value="1"></div>
  <button class="btn pri" id="play" data-t="btnPlay">PLAY</button>
  <div class="row"><button class="btn" id="optB" data-t="btnOptions">SOUND &amp; GRAPHICS</button><button class="btn" id="helpB" data-t="btnControls">CONTROLS</button><button class="btn gybtn" id="gyro" data-t="btnGyro">USE GYROSCOPE</button><button class="btn gybtn" id="camB" data-t="btnCam">USE CAMERA</button><button class="btn" id="camF" hidden><span data-t="camFront">CAM: FRONT</span></button><button class="btn" id="langB2"><span data-t="btnLang">LANGUAGE</span></button><a class="btn" id="homeB" href="https://1nd1g0.github.io/" data-t="btnHome">HOME</a></div>
 </div>
@@ -33,7 +33,7 @@
  <div class="sub" id="pInfo"></div>
  <div class="row"><button class="btn pri" id="resume" data-t="btnResume">RESUME</button><button class="btn" id="restart" data-t="btnRestart">RESTART LEVEL</button></div>
  <div class="row"><button class="btn" id="pmenu" data-t="btnMenu">MENU</button><button class="btn" id="optP" data-t="btnOptions2">OPTIONS</button><button class="btn" id="ctlsP" data-t="btnControls">CONTROLS</button><button class="btn" id="calB2" data-t="btnCal">CALIBRATE</button><a class="btn" id="homeP" href="https://1nd1g0.github.io/" data-t="btnHome">HOME</a></div>
- <div class="row"><span class="sub" data-t="volume">volume<input id="volQ" type="range" min="0" max="100" step="5" value="50"><span id="volQP" class="sub">50%</span></div>
+ <div class="row"><span class="sub" data-t="volume">volume</span><input id="volQ" type="range" min="0" max="100" step="5" value="50"><span id="volQP" class="sub">50%</span></div>
 </div>
 <div id="win" class="ov">
  <h2 id="wTitle" data-t="hWin">LEVEL COMPLETE</h2>
@@ -43,14 +43,14 @@
 <div id="opts" class="ov">
  <h2 data-t="hOpts">OPTIONS</h2>
  <h3 data-t="hSound">SOUND</h3>
- <div class="row"><span class="sub" data-t="volume">volume<input id="volS" type="range" min="0" max="100" step="5" value="50"><span id="volSP" class="sub">50%</span></div>
+ <div class="row"><span class="sub" data-t="volume">volume</span><input id="volS" type="range" min="0" max="100" step="5" value="50"><span id="volSP" class="sub">50%</span></div>
  <div class="row"><button class="btn" id="muteT2"><span data-t="sndOn">SOUND: ON</span></button><button class="btn" id="vibT"><span data-t="vibOn">VIBRATION: ON</span></button></div>
  <h3 data-t="hGraphics">GRAPHICS</h3>
  <div class="row" id="gfxP">
   <button class="btn sm" data-p="max" data-t="preMax">MAXIMUM</button><button class="btn sm" data-p="high" data-t="preHigh">HIGH</button><button class="btn sm" data-p="med" data-t="preMed">MEDIUM</button><button class="btn sm" data-p="low" data-t="preLow">LOW (FAST)</button>
  </div>
  <div class="gx" id="gxF">
-  <span class="fd" data-t="fxNote">The whole game is drawn live from code &mdash; no pre-baked art. Pick a preset above, or build your own look by checking exactly the effects you want; anything you uncheck also helps weak devices.
+  <span class="fd" data-t="fxNote">The whole game is drawn live from code &mdash; no pre-baked art. Pick a preset above, or build your own look by checking exactly the effects you want; anything you uncheck also helps weak devices.</span>
   <label><input type="checkbox" data-f="par"><span data-t="fxPar">3D depth &amp; wall faces</span></label>
   <label><input type="checkbox" data-f="shadow"><span data-t="fxShadow">Drop shadows</span></label>
   <label><input type="checkbox" data-f="caustic"><span data-t="fxCaustic">Light pools &amp; caustics</span></label>
@@ -58,7 +58,7 @@
   <label><input type="checkbox" data-f="water"><span data-t="fxWater">Water animation</span></label>
   <label id="reflL"><input type="checkbox" data-f="refl"><span data-t="fxRefl">Room reflections (needs camera on)</span></label>
  </div>
- <div class="row"><span class="sub" data-t="resLabel">resolution<select id="resS">
+ <div class="row"><span class="sub" data-t="resLabel">resolution</span><select id="resS">
   <option value="1" data-t="resFull">Full (native)</option><option value="0.75" data-t="resHigh">High (75%)</option><option value="0.66" data-t="resMed">Medium (66%)</option><option value="0.5" data-t="resLow">Low (50%)</option></select></div>
  <div class="sub" id="gfxInfo"></div>
  <div class="row"><button class="btn pri" id="optX" data-t="btnClose">CLOSE</button></div>
@@ -70,26 +70,26 @@
   <button class="btn sm" data-m="cam" data-t="tabCam">CAMERA</button><button class="btn sm" data-m="gyro" data-t="tabGyro">GYROSCOPE</button><button class="btn sm" data-m="key" data-t="tabKey">KEYS &middot; PAD &middot; MOUSE &middot; TOUCH</button>
  </div>
  <div class="gx" id="ctlCam">
-  <span class="fd" data-t="noteCam">Applies while USE CAMERA steers the game. The camera slides the crystal ball by following the picture; these correct which way the picture moves.
+  <span class="fd" data-t="noteCam">Applies while USE CAMERA steers the game. The camera slides the crystal ball by following the picture; these correct which way the picture moves.</span>
   <label><input type="checkbox" data-c="cam.fx"><span data-t="flipX">Flip X &mdash; reverse left/right</span></label>
   <label><input type="checkbox" data-c="cam.fy"><span data-t="flipYud">Flip Y &mdash; reverse up/down</span></label>
   <label><input type="checkbox" data-c="cam.ad"><span data-t="antiDrift">Anti-drift &mdash; re-level the neutral point while you hold still</span></label>
-  <label class="sl"><span class="slT" data-t="sensLabel">Sensitivity<input type="range" id="senCam" min="50" max="200" step="5" value="100"><span class="slP" id="senCamP">100%</span></label>
+  <label class="sl"><span class="slT" data-t="sensLabel">Sensitivity</span><input type="range" id="senCam" min="50" max="200" step="5" value="100"><span class="slP" id="senCamP">100%</span></label>
   <button class="btn sm" id="calW1" data-t="calWizard">CALIBRATE &mdash; one-minute wizard for this device</button>
  </div>
  <div class="gx" id="ctlGyro" hidden>
-  <span class="fd" data-t="noteGyro">Applies while USE GYROSCOPE steers the game. The CALIBRATE wizard below already learns your axes; these are your own corrections on top of it.
+  <span class="fd" data-t="noteGyro">Applies while USE GYROSCOPE steers the game. The CALIBRATE wizard below already learns your axes; these are your own corrections on top of it.</span>
   <label><input type="checkbox" data-c="gyro.fx"><span data-t="flipX">Flip X &mdash; reverse left/right</span></label>
   <label><input type="checkbox" data-c="gyro.fy"><span data-t="flipYfb">Flip Y &mdash; reverse forward/back</span></label>
   <label><input type="checkbox" data-c="gyro.ad"><span data-t="antiDrift">Anti-drift &mdash; re-level the neutral point while you hold still</span></label>
-  <label class="sl"><span class="slT" data-t="sensLabel">Sensitivity<input type="range" id="senGyro" min="50" max="200" step="5" value="100"><span class="slP" id="senGyroP">100%</span></label>
+  <label class="sl"><span class="slT" data-t="sensLabel">Sensitivity</span><input type="range" id="senGyro" min="50" max="200" step="5" value="100"><span class="slP" id="senGyroP">100%</span></label>
   <button class="btn sm" id="calW2" data-t="calWizard">CALIBRATE &mdash; one-minute wizard for this device</button>
  </div>
  <div class="gx" id="ctlKey" hidden>
-  <span class="fd" data-t="noteKey">Applies to keyboard, gamepad stick, mouse-drag and touch-drag together. There is no neutral point to drift from here, so no anti-drift &mdash; only axes and gain.
+  <span class="fd" data-t="noteKey">Applies to keyboard, gamepad stick, mouse-drag and touch-drag together. There is no neutral point to drift from here, so no anti-drift &mdash; only axes and gain.</span>
   <label><input type="checkbox" data-c="key.fx"><span data-t="flipX">Flip X &mdash; reverse left/right</span></label>
   <label><input type="checkbox" data-c="key.fy"><span data-t="flipYud">Flip Y &mdash; reverse up/down</span></label>
-  <label class="sl"><span class="slT" data-t="sensLabel">Sensitivity<input type="range" id="senKey" min="50" max="200" step="5" value="100"><span class="slP" id="senKeyP">100%</span></label>
+  <label class="sl"><span class="slT" data-t="sensLabel">Sensitivity</span><input type="range" id="senKey" min="50" max="200" step="5" value="100"><span class="slP" id="senKeyP">100%</span></label>
  </div>
  <h3 data-t="hHelp">HOW EACH INPUT WORKS</h3>
  <div class="ctl">
@@ -143,60 +143,60 @@
 <!-- BUILD-MAP generated by build.js 2026-12-05 — byte offsets (0-based) of each minified module in THIS file.
      To study one: extract its range, pretty-print it; it matches src/<name>.js.
      Do NOT hand-edit this file: regenerate from src/ with "node build.js".
-  block game:0 starts @14621  (modules in order: 00-crystal-ball-in-a, 01-tiny-helpers, 02-seeded-prng-xmur3-hash, 03-value-noise-2d-seeded, 04-user-preferences-all-persi, 05-procedural-audio-haptics, 06-procedural-textures-all-of, 07-translations, lang.csv, 08-level-constants, 09-procedural-level-generatio, 10-pits-keep-a-hole, 11-tiles-ice-water-crumbling, 12-fans-force-fields-across, 13-moving-barriers-sliding-ga, 14-bumpers-at-open-junctions, 15-checkpoints-on-the-path, 16-stars-on-the-solution, 17-final-safety-no-collectibl, 18-merged-wall-rectangles-col, 19-canvas-view-adaptive-quali, 20-static-level-baking-wooden, 21-game-state, 22-input-keyboard-pointer-dra, 23-fixed-step-physics, 24-camera-steering-engine, 25-light-source-bright-weight, 26-marble-reflection-the-comp, 27-rendering, 28-board-walls-perspective-bo, 29-screens-flow, 30-menu-aim-ball, 31-light-through-the-glass, 32-the-glass-marble-navy, 33-ui-wiring, 34-controls-page-help-a, 35-main-loop-adaptive-quality, 36-boot, 37-calibration-wizard, guide-steps, guide)
-    00-crystal-ball-in-a@14646
-    01-tiny-helpers@14671
-    02-seeded-prng-xmur3-hash@14841
-    03-value-noise-2d-seeded@15518
-    04-user-preferences-all-persi@16003
-    05-procedural-audio-haptics@17756
-    06-procedural-textures-all-of@20406
-    07-translations@23950
-    lang.csv       @27447
-    08-level-constants@55274
-    09-procedural-level-generatio@55405
-    10-pits-keep-a-hole@57513
-    11-tiles-ice-water-crumbling@58093
-    12-fans-force-fields-across@59186
-    13-moving-barriers-sliding-ga@59678
-    14-bumpers-at-open-junctions@60329
-    15-checkpoints-on-the-path@60645
-    16-stars-on-the-solution@60845
-    17-final-safety-no-collectibl@61502
-    18-merged-wall-rectangles-col@62247
-    19-canvas-view-adaptive-quali@63194
-    20-static-level-baking-wooden@63711
-    21-game-state  @65604
-    22-input-keyboard-pointer-dra@65916
-    23-fixed-step-physics@70993
-    24-camera-steering-engine@75070
-    25-light-source-bright-weight@77841
-    26-marble-reflection-the-comp@78192
-    27-rendering   @82898
-    28-board-walls-perspective-bo@86382
-    29-screens-flow@92450
-    30-menu-aim-ball@92624
-    31-light-through-the-glass@96066
-    32-the-glass-marble-navy@97017
-    33-ui-wiring   @100045
-    34-controls-page-help-a@102647
-    35-main-loop-adaptive-quality@106071
-    36-boot        @107704
-    37-calibration-wizard@108510
-    guide-steps    @116397
-    guide          @118547
-  block selfupdate:1 starts @131474  (modules in order: selfupdate)
-    selfupdate     @131492
-  block debug-loader:2 starts @132232  (modules in order: debug-loader)
-    debug-loader   @132252
-  block fs:3 starts @132903  (modules in order: fs)
-    fs             @132913
-  block fs-glue:4 starts @142789  (modules in order: fs-glue)
-    fs-glue        @142804
-  block no-touch:5 starts @142939  (modules in order: no-touch)
-    no-touch       @142955
-  block uinav starts @143236  (modules in order: uinav, nav-glue)
-    uinav          @143247
-    nav-glue       @147258
-     (the BUILD-MAP itself sits at byte 147310) --></body>
+  block game:0 starts @14698  (modules in order: 00-crystal-ball-in-a, 01-tiny-helpers, 02-seeded-prng-xmur3-hash, 03-value-noise-2d-seeded, 04-user-preferences-all-persi, 05-procedural-audio-haptics, 06-procedural-textures-all-of, 07-translations, lang.csv, 08-level-constants, 09-procedural-level-generatio, 10-pits-keep-a-hole, 11-tiles-ice-water-crumbling, 12-fans-force-fields-across, 13-moving-barriers-sliding-ga, 14-bumpers-at-open-junctions, 15-checkpoints-on-the-path, 16-stars-on-the-solution, 17-final-safety-no-collectibl, 18-merged-wall-rectangles-col, 19-canvas-view-adaptive-quali, 20-static-level-baking-wooden, 21-game-state, 22-input-keyboard-pointer-dra, 23-fixed-step-physics, 24-camera-steering-engine, 25-light-source-bright-weight, 26-marble-reflection-the-comp, 27-rendering, 28-board-walls-perspective-bo, 29-screens-flow, 30-menu-aim-ball, 31-light-through-the-glass, 32-the-glass-marble-navy, 33-ui-wiring, 34-controls-page-help-a, 35-main-loop-adaptive-quality, 36-boot, 37-calibration-wizard, guide-steps, guide)
+    00-crystal-ball-in-a@14723
+    01-tiny-helpers@14748
+    02-seeded-prng-xmur3-hash@14918
+    03-value-noise-2d-seeded@15595
+    04-user-preferences-all-persi@16080
+    05-procedural-audio-haptics@17833
+    06-procedural-textures-all-of@20483
+    07-translations@24027
+    lang.csv       @27524
+    08-level-constants@55351
+    09-procedural-level-generatio@55482
+    10-pits-keep-a-hole@57590
+    11-tiles-ice-water-crumbling@58170
+    12-fans-force-fields-across@59263
+    13-moving-barriers-sliding-ga@59755
+    14-bumpers-at-open-junctions@60406
+    15-checkpoints-on-the-path@60722
+    16-stars-on-the-solution@60922
+    17-final-safety-no-collectibl@61579
+    18-merged-wall-rectangles-col@62324
+    19-canvas-view-adaptive-quali@63271
+    20-static-level-baking-wooden@63788
+    21-game-state  @65681
+    22-input-keyboard-pointer-dra@65993
+    23-fixed-step-physics@71070
+    24-camera-steering-engine@75147
+    25-light-source-bright-weight@77918
+    26-marble-reflection-the-comp@78269
+    27-rendering   @82975
+    28-board-walls-perspective-bo@86459
+    29-screens-flow@92527
+    30-menu-aim-ball@92701
+    31-light-through-the-glass@96143
+    32-the-glass-marble-navy@97094
+    33-ui-wiring   @100122
+    34-controls-page-help-a@102724
+    35-main-loop-adaptive-quality@106148
+    36-boot        @107781
+    37-calibration-wizard@108587
+    guide-steps    @116474
+    guide          @118624
+  block selfupdate:1 starts @131551  (modules in order: selfupdate)
+    selfupdate     @131569
+  block debug-loader:2 starts @132309  (modules in order: debug-loader)
+    debug-loader   @132329
+  block fs:3 starts @132980  (modules in order: fs)
+    fs             @132990
+  block fs-glue:4 starts @142866  (modules in order: fs-glue)
+    fs-glue        @142881
+  block no-touch:5 starts @143016  (modules in order: no-touch)
+    no-touch       @143032
+  block uinav starts @143313  (modules in order: uinav, nav-glue)
+    uinav          @143324
+    nav-glue       @147335
+     (the BUILD-MAP itself sits at byte 147387) --></body>
 </html>
